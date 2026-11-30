@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Front-end design exercise: a static replica of the Facebook login page. Not affiliated with Meta.">
+  <title>Facebook – log in or sign up</title>
+  <link rel="icon" href="facebook-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page">
+
+    <!-- Left: brand, headline and illustration -->
+    <section class="hero" aria-label="Facebook">
+      <a class="hero__logo" href="#" aria-label="Facebook">
+        <img src="facebook-logo.svg" alt="Facebook" width="60" height="60">
+      </a>
+
+      <img class="hero__art" src="hero.svg" alt="" width="410" height="460">
+
+      <h1 class="hero__title">
+        Explore the things <span class="hero__title-accent">you love.</span>
+      </h1>
+    </section>
+
+    <!-- Right: login panel -->
+    <section class="login" aria-labelledby="login-heading">
+      <div class="login__box">
+        <h2 class="login__heading" id="login-heading">Log in to Facebook</h2>
+
+        <!-- Demo form only: never submitted, validated or sent anywhere -->
+        <form class="form" id="login-form" action="#" method="post" novalidate autocomplete="off">
+          <div class="field">
+            <input class="field__input" type="text" id="email" placeholder=" " aria-label="Email address or mobile number">
+            <label class="field__label" for="email">Email address or mobile number</label>
+          </div>
+
+          <div class="field">
+            <input class="field__input" type="password" id="password" placeholder=" " aria-label="Password">
+            <label class="field__label" for="password">Password</label>
+          </div>
+
+          <button class="btn btn--primary" type="submit">Log in</button>
+
+          <a class="form__forgot" href="#">Forgotten password?</a>
+
+          <a class="btn btn--outline form__create" href="#" role="button">Create new account</a>
+        </form>
+
+        <a class="login__meta" href="#" aria-label="Meta">
+          <img src="meta-logo.svg" alt="Meta" width="80" height="20">
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <ul class="footer__list footer__list--languages">
+        <li><a href="#">English (UK)</a></li>
+        <li><a href="#" lang="ml">മലയാളം</a></li>
+        <li><a href="#" lang="ta">தமிழ்</a></li>
+        <li><a href="#" lang="kn">ಕನ್ನಡ</a></li>
+        <li><a href="#" lang="hi">हिन्दी</a></li>
+        <li><a href="#" lang="ur" dir="rtl">اردو</a></li>
+        <li><a href="#" lang="bn">বাংলা</a></li>
+        <li><a href="#">More languages…</a></li>
+      </ul>
+
+      <ul class="footer__list footer__list--links">
+        <li><a href="#">Sign up</a></li>
+        <li><a href="#">Log in</a></li>
+        <li><a href="#">Messenger</a></li>
+        <li><a href="#">Facebook Lite</a></li>
+        <li><a href="#">Video</a></li>
+        <li><a href="#">Meta Pay</a></li>
+        <li><a href="#">Meta Store</a></li>
+        <li><a href="#">Meta Quest</a></li>
+        <li><a href="#">Ray-Ban Meta</a></li>
+        <li><a href="#">Meta AI</a></li>
+        <li><a href="#">Muse</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Threads</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Privacy Centre</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Create ad</a></li>
+        <li><a href="#">Create Page</a></li>
+        <li><a href="#">Developers</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Cookies</a></li>
+        <li><a href="#">AdChoices</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Help</a></li>
+        <li><a href="#">Contact uploading and non-users</a></li>
+      </ul>
+
+      <p class="footer__copy">Meta © 2026 &middot; Design exercise, not affiliated with Meta</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
